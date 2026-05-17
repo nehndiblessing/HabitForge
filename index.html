@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HabitForge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="header">
+    <h1>HabitForge</h1>
+    <p>Build consistency one day at a time.</p>
+  </header>
+
+  <main class="container">
+
+    <section class="habit-form-section">
+      <form id="habit-form" class="habit-form">
+        <div class="form-group">
+          <label for="habit-input">Habit Name</label>
+          <input
+            type="text"
+            id="habit-input"
+            placeholder="Enter a habit"
+            required
+          />
+        </div>
+
+        <button type="submit" class="add-btn">
+          Add Habit
+        </button>
+      </form>
+    </section>
+
+    <section class="stats-section">
+      <div class="stat-card">
+        <h3>Total Habits</h3>
+        <p id="total-habits">0</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>Completed Today</h3>
+        <p id="completed-habits">0</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>Longest Streak</h3>
+        <p id="longest-streak">0</p>
+      </div>
+    </section>
+
+    <section class="habits-section">
+      <div id="habit-list" class="habit-list"></div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
